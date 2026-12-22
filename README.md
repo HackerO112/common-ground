@@ -281,6 +281,19 @@ Most community apps try to do everything. Common Ground does six things well:
 
 ---
 
+---
+
+## 🆓 Free alternative to paid tools
+
+Common Ground is free to self-host. It replaces paid neighbourhood and community-management subscriptions with six shared boards:
+
+| Paid tool | What people pay for | Free alternative in Common Ground |
+| :--- | :--- | :--- |
+| **Nextdoor ads / business plans** | Paid promotion and business tools for neighbourhood reach | Free neighbourhood boards for six local needs with no ads |
+| **Meetup Pro** | Subscription for running community groups | Free community coordination with open sign-up and six purpose-built modules |
+| **SignUpGenius paid plans** | Paid plans for advanced sign-up forms | Free blood-donor, tuition, water and food-rescue boards with live status |
+| **Local HOA / community portals** | Paid society-management software | Free self-hosted React + Express app with SQLite and demo login |
+
 ## License
 
 MIT License — feel free to use this in your own neighbourhood.
