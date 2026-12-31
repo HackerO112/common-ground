@@ -1,30 +1,19 @@
-  ## Common Ground
+<img src=".github/readme-cover.svg" width="100%" alt="Common Ground — Help starts next door." />
 
-> Six everyday problems. One place to solve them.
+[**Visit the demo ↗**](https://visionary-fresh-plate-link.base44.app/)　·　[Six Modules](#guide-1)　·　[Getting Started](#guide-2)　·　[Contributing](#guide-3)
 
-<p align="center">
-  <a href="https://visionary-fresh-plate-link.base44.app/" target="_blank">
-    <img src="https://img.shields.io/badge/Live_Demo-Visit_App-0ea5e9?style=for-the-badge&logo=google-chrome" alt="Live Demo"/>
-  </a>
-  <a href="#">
-    <img src="https://img.shields.io/badge/Backend_API-Node.js_Express-339933?style=for-the-badge&logo=node.js" alt="Backend API"/>
-  </a>
-  <a href="#">
-    <img src="https://img.shields.io/badge/Frontend-React_TanStack_Start-000000?style=for-the-badge&logo=react" alt="Frontend"/>
-  </a>
-</p>
+# Common Ground
 
-<p align="center">
-  Built for ordinary neighbourhoods. No setup, no training, no forms to fill in twice.
-</p>
+A shop has food left at closing time. Someone nearby can reserve it and collect it. Common Ground applies that same local coordination to tuition, care, street repairs, blood requests and water supply.
+
+> **Try a handoff**  
+> Start with a surplus food listing. Follow its status from availability to reservation and collection.
+
+<sub>I built this project with substantial help from AI tools, from early design through code and revisions.</sub>
 
 ---
 
-## What It Does
-
-Food thrown away while people go hungry. A parent's medicines kept in someone's memory. Streets that stay broken because reporting them goes nowhere. A night spent calling strangers for blood. A tanker nobody can time. Coaching a family cannot afford.
-
-Common Ground is a working answer to all six — not a concept, not a mockup. A neighbourhood coordination platform where neighbours help neighbours, one screen at a time.
+<a name="guide-1"></a>
 
 ## Six Modules
 
@@ -66,6 +55,8 @@ Visit the reference design: **[Common Ground on Base44](https://visionary-fresh-
 
 ---
 
+<a name="guide-2"></a>
+
 ## Getting Started
 
 ### Prerequisites
@@ -85,7 +76,6 @@ cd common-ground
 ```bash
 cd server
 npm install
-rm -f database.sqlite          # fresh database (optional)
 node server.js
 ```
 
@@ -96,7 +86,7 @@ The API will run at **http://localhost:5000**
 Open a new terminal:
 
 ```bash
-cd client   # or the root if frontend files are at root
+# From the root of the repository
 npm install
 npm run dev
 ```
@@ -109,16 +99,9 @@ Go to **http://localhost:5173** in your browser.
 
 ---
 
-## Demo Credentials
+## Demo access
 
-| Field | Value |
-|-------|-------|
-| Email | `demo@commonground.local` |
-| Password | `demo1234` |
-
-Or register your own account at **/signup**.
-
----
+Use a separate test account with sample data for local development. Keep sign-in details out of version control.
 
 ## API Endpoints
 
@@ -271,6 +254,8 @@ Most community apps try to do everything. Common Ground does six things well:
 
 ---
 
+<a name="guide-3"></a>
+
 ## Contributing
 
 1. Fork the repository
@@ -278,8 +263,6 @@ Most community apps try to do everything. Common Ground does six things well:
 3. Commit your changes (`git commit -m 'Add amazing feature'`)
 4. Push to the branch (`git push origin feature/amazing-feature`)
 5. Open a Pull Request
-
----
 
 ---
 
