@@ -1,6 +1,6 @@
 <img src=".github/readme-cover.svg" width="100%" alt="Common Ground — Help starts next door." />
 
-[**Visit the demo ↗**](https://visionary-fresh-plate-link.base44.app/)　·　[Six Modules](#guide-1)　·　[Getting Started](#guide-2)　·　[Contributing](#guide-3)
+[Visual tour](#tour)　·　[**Visit the demo ↗**](https://visionary-fresh-plate-link.base44.app/)　·　[Six Modules](#guide-1)　·　[Getting Started](#guide-2)　·　[Contributing](#guide-3)
 
 # Common Ground
 
@@ -12,6 +12,24 @@ A shop has food left at closing time. Someone nearby can reserve it and collect 
 <sub>I built this project with substantial help from AI tools, from early design through code and revisions.</sub>
 
 ---
+
+<a name="tour"></a>
+
+## From a neighbourhood to a board
+
+<a href=".github/walkthrough.jpg"><img src=".github/walkthrough.jpg" width="100%" alt="The landing page introduces six ways to coordinate with neighbours." /></a>
+
+<sub>Local renders of the landing page with a signed-out test state.</sub>
+
+1. Choose **Get started** or sign in to an existing account.
+2. Find the board matching the task, such as **Surplus Food**.
+3. Post the availability window or reserve a listing and coordinate pickup.
+
+### The six boards
+
+<a href=".github/after.jpg"><img src=".github/after.jpg" width="100%" alt="Scroll down to compare food sharing, care coordination and street reporting." /></a>
+
+Scroll down to compare food sharing, care coordination and street reporting.
 
 <a name="guide-1"></a>
 
